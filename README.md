@@ -1,11 +1,11 @@
 # Night Shift Operator — Retro-Futuristic Mission Patch
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-night--shift--operator-orange)](https://make.fun/competitions/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
-[![GitHub repository](https://img.shields.io/badge/GitHub-jehan771%2Fnight--shift--operator--1217-blue)](https://github.com/jehan771/night-shift-operator-1217)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/jehan771/night-shift-operator-1217/blob/main/LICENSE)
+[![make.fun competition](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/jehan771/night-shift-operator-1217/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/jehan771/night-shift-operator-1217/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
 Entry for the make.fun competition
-[`u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e`](https://make.fun/competitions/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[`u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e`](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 ("Night Shift Operator: Retro-Futuristic Mission Patch"), in the repository
 [jehan771/night-shift-operator-1217](https://github.com/jehan771/night-shift-operator-1217).
 
@@ -26,5 +26,5 @@ node main.ts   # or: bun main.ts
 ```
 
 Writes one deterministic 1024×1024 PNG (≤ 1 MiB) to `/output/entry.png`.
-The artwork was rendered at 3× supersampling, quantized to 128 colours and
-embedded in `main.ts` as base64, so every run produces the identical file.
+`main.ts` is a purely programmatic rasterizer: the artwork is drawn
+procedurally at run time, so every run produces the identical file.
